@@ -1,1 +1,0 @@
-import{d4 as e,ea as t,e9 as x,eb as a,ec as c}from"./index-R3uYzDWI.js";const n=({onClick:s,text:l})=>e.jsxs(t,{onClick:s,children:[e.jsx(x,{children:e.jsx(a,{})}),e.jsx(c,{children:l})]});export{n as l};
